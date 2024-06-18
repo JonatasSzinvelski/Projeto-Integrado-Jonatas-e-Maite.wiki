@@ -55,7 +55,7 @@ Este projeto tem como objetivo desenvolver uma distribuição Linux personalizad
 
 Este módulo gerencia a comunicação entre o Raspberry e o ESP32
 
-Funcionalidades:
+### Funcionalidades:
   
      * Estabelece a comunicação
   
@@ -63,7 +63,7 @@ Funcionalidades:
 
      * Gerencia erros de comunicação
 
-Tecnologia
+### Tecnologia
 
      * Protocolo comunicação UART
 
@@ -73,7 +73,7 @@ Tecnologia
 
 Este módulo gerencia as entradas e saídas dos pinos GPIO da Raspberry Pi, permitindo a interação com saída de pinos e pinos de comunicação RX e TX.
 
-Funcionalidades:
+### Funcionalidades:
 
      * Escrita em pinos de saída
   
@@ -81,7 +81,7 @@ Funcionalidades:
 
      * Manipular pinos TX e RX
 
-Tecnologia
+### Tecnologia
 
      * RPi.GPIO em python
 
@@ -89,7 +89,7 @@ Tecnologia
 
 Este módulo gerencia a inicialização do sistema operacional do Raspberry Pi e garante que a aplicação específica seja iniciada automaticamente durante o boot.
 
-Funcionalidades:
+### Funcionalidades:
 
      * Configuração do bootloader
   
@@ -97,7 +97,7 @@ Funcionalidades:
 
      * Gerencia de scripts de inicialização
 
-Tecnologia
+### Tecnologia
 
      * Bash scripts
 
@@ -112,7 +112,7 @@ Funcionalidades:
 
      * Armazenamento de informação pertinentes a aplicação
 
-Tecnologia
+### Tecnologia
 
      * Sistema de arquivos Linux
 
