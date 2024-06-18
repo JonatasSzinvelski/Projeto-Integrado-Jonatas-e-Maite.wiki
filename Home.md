@@ -70,7 +70,7 @@ Tecnologia
 
 - [Módulo de GPIO](./Módulo-de-Gerenciamento-de-Tarefas)
 
-Este módulo gerencia as entradas e saídas dos pinos GPIO da Raspberry Pi, permitindo a interação com sa[ida de pinos e pinos de comunicação RX e TX.
+Este módulo gerencia as entradas e saídas dos pinos GPIO da Raspberry Pi, permitindo a interação com saída de pinos e pinos de comunicação RX e TX.
 
 Funcionalidades:
 
