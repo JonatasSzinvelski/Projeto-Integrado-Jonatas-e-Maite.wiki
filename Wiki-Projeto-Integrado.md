@@ -121,3 +121,21 @@ Funcionalidades:
 # Aplicação
 
 A aplicação desenvolvida para este projeto tem como objetivo controlar três LEDs conectados a uma placa Raspberry Pi. Os LEDs piscam alternadamente em um intervalo de 4 segundos, e a aplicação deve comunicar ao ESP32 qual LED está aceso em um dado momento. Além disso, a aplicação possui um sistema de persistência de estado, garantindo que, em caso de reinicialização do sistema, o estado atual dos LEDs seja restaurado, permitindo que o ciclo de piscar continue de onde parou.
+
+# Testes
+
+## Teste de BOOT
+
+Verificar se o Raspberry está iniciando de forma correta e se a aplicação esta inicializando logo após o boot de forma automatica.
+
+## Teste de GPIO
+
+Verificar se os LEDs estão piscando de forma alternada, conforme descrito pela aplicação.
+
+## Teste de Armazenamento
+
+Verificar se esta sendo salvo na memória a ultima posição do led, possível testas realizando o reboot no Raspberry e verificar se esta retomando a aplicação do mesmo ponto que encerrou.
+
+## Teste de Comunicação
+
+Verificar se a comunicação este o Raspberry e o ESP32 esta acontecendo de forma coerente, basta verificar se o ESP32 está recebendo as mensagens enviadas pelo Respberry.
