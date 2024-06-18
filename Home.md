@@ -38,7 +38,6 @@ Este projeto tem como objetivo desenvolver uma distribuição Linux personalizad
 4. A comunicação entre a Raspberry Pi e o ESP32 deve ser criptografada para garantir a segurança dos dados transmitidos.
 
 # Arquitetura do Sistema
-- [Diagrama de Arquitetura](./Diagrama-de-Arquitetura)
 - [Descrição dos Módulos](./Descrição-dos-Módulos)
 
 Módulo de Comunicação: Gerencia a comunicação entre o Raspberry PI e o ESP32
