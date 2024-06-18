@@ -116,6 +116,7 @@ Tecnologia
 
      * Biblioteca os em Python
 
+# Aplicação
 - [Descrição Aplicação](./Descrição-Aplicação)
 
 A aplicação desenvolvida para este projeto tem como objetivo controlar três LEDs conectados a uma placa Raspberry Pi. Os LEDs piscam alternadamente em um intervalo de 4 segundos, e a aplicação deve comunicar ao ESP32 qual LED está aceso em um dado momento. Além disso, a aplicação possui um sistema de persistência de estado, garantindo que, em caso de reinicialização do sistema, o estado atual dos LEDs seja restaurado, permitindo que o ciclo de piscar continue de onde parou.
