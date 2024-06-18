@@ -117,12 +117,6 @@ Tecnologia
 
      * Biblioteca os em Python
 
-# Tecnologias e Ferramentas
-- [Tecnologias Utilizadas](./Tecnologias-Utilizadas)
-- [Ferramentas de Desenvolvimento](./Ferramentas-de-Desenvolvimento)
 
-# Instalação e Configuração
-- [Pré-requisitos](./Pré-requisitos)
-- [Passos para Instalação](./Passos-para-Instalação)
 
 
